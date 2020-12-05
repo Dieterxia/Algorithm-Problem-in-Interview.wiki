@@ -9,11 +9,11 @@ n个记录的直接选择排序可经过n-1趟直接选择排序得到有序结�
 **Java实现：**
 ```java
 function selectionSort(arr) {
-    varlen = arr.length;
-    varminIndex, temp;
-    for(vari = 0; i < len - 1; i++) {
+    var len = arr.length;
+    var minIndex, temp;
+    for(var i = 0; i < len - 1; i++) {
         minIndex = i;
-        for(varj = i + 1; j < len; j++) {
+        for(var j = i + 1; j < len; j++) {
             if(arr[j] < arr[minIndex]) {     // 寻找最小的数
                 minIndex = j;                 // 将最小数的索引保存
             }
@@ -22,6 +22,6 @@ function selectionSort(arr) {
         arr[i] = arr[minIndex];
         arr[minIndex] = temp;
     }
-    returnarr;
+    return arr;
 } 
 ```
