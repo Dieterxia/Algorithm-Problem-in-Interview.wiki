@@ -12,7 +12,7 @@ function mergeSort(arr) {
     if(len < 2) {
         return arr;
     }
-    // 分成两组， 分别进行合并排序（迭代），再合并
+    // 分成两组， 分别进行合并排序（递归），再合并
     var middle = Math.floor(len / 2),
         left = arr.slice(0, middle), //切片，0-middle的数组
         right = arr.slice(middle); // middle到最后元素的数组
