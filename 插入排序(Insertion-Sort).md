@@ -12,9 +12,9 @@
 **Java实现：**
 ```java
 function insertionSort(arr) {
-    varlen = arr.length;
-    varpreIndex, current;
-    for(vari = 1; i < len; i++) {
+    var len = arr.length;
+    var preIndex, current;
+    for(var i = 1; i < len; i++) {
         preIndex = i - 1;
         current = arr[i];
         while(preIndex >= 0 && arr[preIndex] > current) {
@@ -23,6 +23,6 @@ function insertionSort(arr) {
         }
         arr[preIndex + 1] = current;
     }
-    returnarr;
+    return arr;
 }
 ```
