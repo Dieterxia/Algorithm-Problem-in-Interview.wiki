@@ -12,7 +12,7 @@ function shellSort(arr) {
     var len = arr.length;
     for(var gap = Math.floor(len / 2); gap > 0; gap = Math.floor(gap / 2)) {
         // 注意：这里和动图演示的不一样，动图是分组执行，实际操作是多个分组交替执行
-        // gap时增量 
+        // gap是增量 多个不同增量进行排序
         for(var i = gap; i < len; i++) {
             var j = i;
             var current = arr[i];
