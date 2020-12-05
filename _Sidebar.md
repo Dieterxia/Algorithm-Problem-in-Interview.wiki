@@ -2,4 +2,23 @@
 ### Python
 * [栈](https://github.com/Dieterxia/Interview-algorithm-questions/wiki/%E6%A0%88)
 * [堆](https://github.com/Dieterxia/Interview-algorithm-questions/wiki/%E5%A0%86)
-* [排序方法总结](https://github.com/Dieterxia/Interview-algorithm-questions/wiki/%E6%8E%92%E5%BA%8F%E6%96%B9%E6%B3%95%E6%80%BB%E7%BB%93)
+
+### [排序方法总结](https://github.com/Dieterxia/Interview-algorithm-questions/wiki/%E6%8E%92%E5%BA%8F%E6%96%B9%E6%B3%95%E6%80%BB%E7%BB%93)
+#### 1. 比较类排序
+* 交换排序
+  * [冒泡排序](https://github.com/Dieterxia/Interview-algorithm-questions/wiki/%E5%86%92%E6%B3%A1%E6%8E%92%E5%BA%8F%EF%BC%88Bubble-Sort%EF%BC%89)
+  * [快速排序](https://github.com/Dieterxia/Interview-algorithm-questions/wiki/%E5%BF%AB%E9%80%9F%E6%8E%92%E5%BA%8F%EF%BC%88Quick-Sort%EF%BC%89)
+* 插入排序
+  * [简单插入排序](https://github.com/Dieterxia/Interview-algorithm-questions/wiki/%E6%8F%92%E5%85%A5%E6%8E%92%E5%BA%8F(Insertion-Sort))
+  * [希尔排序](https://github.com/Dieterxia/Interview-algorithm-questions/wiki/%E5%B8%8C%E5%B0%94%E6%8E%92%E5%BA%8F%EF%BC%88Shell-Sort%EF%BC%89)
+* 选择排序
+  * [简单选择排序](https://github.com/Dieterxia/Interview-algorithm-questions/wiki/%E9%80%89%E6%8B%A9%E6%8E%92%E5%BA%8F%EF%BC%88Selection-Sort%EF%BC%89)
+  * [堆排序](https://github.com/Dieterxia/Interview-algorithm-questions/wiki/%E5%A0%86%E6%8E%92%E5%BA%8F%EF%BC%88Heap-Sort%EF%BC%89)
+* 归并排序
+  * [二路归并排序](https://github.com/Dieterxia/Interview-algorithm-questions/wiki/%E5%BD%92%E5%B9%B6%E6%8E%92%E5%BA%8F%EF%BC%88Merge-Sort%EF%BC%89)
+  * 多路归并排序
+
+#### 2. 非比较排序
+* [计数排序](https://github.com/Dieterxia/Interview-algorithm-questions/wiki/%E8%AE%A1%E6%95%B0%E6%8E%92%E5%BA%8F%EF%BC%88Counting-Sort%EF%BC%89)
+* [桶排序](https://github.com/Dieterxia/Interview-algorithm-questions/wiki/%E6%A1%B6%E6%8E%92%E5%BA%8F%EF%BC%88Bucket-Sort%EF%BC%89)
+* [基数排序](https://github.com/Dieterxia/Interview-algorithm-questions/wiki/%E5%9F%BA%E6%95%B0%E6%8E%92%E5%BA%8F%EF%BC%88Radix-Sort%EF%BC%89)
