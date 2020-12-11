@@ -28,4 +28,5 @@
 * [基数排序](https://github.com/Dieterxia/Interview-algorithm-questions/wiki/%E5%9F%BA%E6%95%B0%E6%8E%92%E5%BA%8F%EF%BC%88Radix-Sort%EF%BC%89)
 ### Java
 * 数据结构
-* [算法](https://github.com/Dieterxia/Algorithm-Problem-in-Interview/wiki/j%E9%93%BE%E8%A1%A8)
+  *[链表](https://github.com/Dieterxia/Algorithm-Problem-in-Interview/wiki/j%E9%93%BE%E8%A1%A8)
+* 算法
