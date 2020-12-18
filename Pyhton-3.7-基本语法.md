@@ -1,10 +1,23 @@
 ##### 目录
 [输入输出](#输入输出)  
-[Emphasis](#emphasis)  
-...snip...    
 
 ## 输入输出
-* 输入: 
-* 输出: print() 
+* https://www.runoob.com/python3/python3-inputoutput.html
+* 输出: _print()_ 
+  * 格式化输出：https://www.runoob.com/w3cnote/python3-print-func-b.html
+  * print(x) 自动换行，再加'\n'就是两行，不想换行则print(x, end='')
+  * _str()_: 返回''. 
+    1. _'12'.zfill(5)_ 在数字的左边填充0 -> '00012'
+    2. _str().format()_
+       * '{}网址： "{}!"'.format('菜鸟', 'com') -> '菜鸟网址： "com!"'
+       * '站点列表 {0}, {1}, 和 {other}'.format('G', 'R', other='T') -> '站点列表 G, R, 和 T'
+       * !a (使用 ascii()), !s (使用 str()) 和 !r (使用 repr()) 可以用于在格式化某个值之前对其进行转化: e.g. '{!a}'.format(math.pi)
+       * '{0:10} ==> {1:5d}'.format('name', 12) -> 第一个0：'name'靠左至少占10格，第二个1：12靠右至少占5格. {:2.3f} -> 保留三位小数，至少占两格
+       * d = {'g': 1, 'r': 2, 't': 3}: 'r: {0[r]:d}; g: {0[g]:d}; t: {0[t]:d}'.format(d) = 'r: {r}; g: {g:d}; t: {t:d}'.format(**d) -> 'r: 2; g: 1; t: 3'
+     
+  * _repr()_: 返回解释器易读的表达形式 "". 
+    1. _repr(x).rjust(2)_ 将字符串靠右, 并在左边填充空格, 至少占2格 (ljust(), center() 分别靠左，中间)
+* 输入: _input()_
+
 
 ## 
