@@ -6,6 +6,7 @@
 
 ### 数据结构
 * [链表](https://github.com/Dieterxia/Interview-algorithm-questions/wiki/%E9%93%BE%E8%A1%A8)
+* [二叉树](https://github.com/Dieterxia/Algorithm-Problem-in-Interview/wiki/%E4%BA%8C%E5%8F%89%E6%A0%91)
 
 ### [Pyhton3 基本语法](https://github.com/Dieterxia/Algorithm-Problem-in-Interview/wiki/Pyhton3-%E5%9F%BA%E6%9C%AC%E8%AF%AD%E6%B3%95#%E7%9B%AE%E5%BD%95) 
 
