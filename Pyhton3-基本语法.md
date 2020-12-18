@@ -1,6 +1,6 @@
 ##### [目录](#目录)  
 1. [输入输出](#输入输出)  
-2. [List](#list)  
+2. [运算符](#运算符)  
 
 ## 输入输出
 * https://www.runoob.com/python3/python3-inputoutput.html
@@ -21,5 +21,5 @@
 * 输入: _input()_
 
 
-## List
-asd__
+## 运算符
+* https://www.runoob.com/python3/python3-basic-operators.html
