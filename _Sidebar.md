@@ -7,6 +7,8 @@
 ### 数据结构
 * [链表](https://github.com/Dieterxia/Interview-algorithm-questions/wiki/%E9%93%BE%E8%A1%A8)
 
+### [Pyhton 3.7 基本语法](https://github.com/Dieterxia/Algorithm-Problem-in-Interview/wiki/Pyhton-3.7-%E5%9F%BA%E6%9C%AC%E8%AF%AD%E6%B3%95#%E8%BE%93%E5%85%A5%E8%BE%93%E5%87%BA) 
+
 ### [排序方法总结](https://github.com/Dieterxia/Interview-algorithm-questions/wiki/%E6%8E%92%E5%BA%8F%E6%96%B9%E6%B3%95%E6%80%BB%E7%BB%93)
 #### 1. 比较类排序
 * 交换排序
