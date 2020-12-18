@@ -1,6 +1,9 @@
 ##### [目录](#目录)  
 1. [输入输出](#输入输出)  
 2. [运算符](#运算符)  
+3. [字符串](#字符串)  
+4. [列表](#列表)  
+5. [字典](#字典)  
 
 ## 输入输出
 * https://www.runoob.com/python3/python3-inputoutput.html
@@ -23,3 +26,11 @@
 
 ## 运算符
 * https://www.runoob.com/python3/python3-basic-operators.html
+
+## 字符串
+* 
+
+## 列表
+
+
+## 字典
