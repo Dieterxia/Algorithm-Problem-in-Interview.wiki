@@ -10,7 +10,8 @@
 * 输出: _print()_ 
   * 格式化输出：https://www.runoob.com/w3cnote/python3-print-func-b.html
   * print(x) 自动换行，再加'\n'就是两行，不想换行则print(x, end='')
-  * _str()_: 返回''. _repr()_: 返回解释器易读的表达形式 "".
+  * _str()_: 返回更适合人阅读的nice string。 _repr()_: 返回解释器易读的canonical strng, 同时会返回Python解析器能够识别的数据细节, 支持 
+    eval(repr(object)) == object。
     1. _''.rjust(2)_ 将字符串靠右, 并在左边填充空格, 至少占2格 (ljust(), center() 分别靠左，中间)
     2. _'12'.zfill(5)_ 在数字的左边填充0 -> '00012'
     3. _str().format()_
