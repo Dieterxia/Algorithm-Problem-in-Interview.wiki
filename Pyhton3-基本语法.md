@@ -35,6 +35,7 @@
 * 初始化创建：[0]*2可以，但[[0]*2]*2不行每行的数组所对应的地址相同，得用[[0]*2 for _ in range(2)]
 * 添加：list.append()还是原来的地址。[] + []新地址放这个新list, 不改变原list.
 * 赋值：a = b则指的是同一个地址。a = b.copy()或者b[:]则指向新地址。
+* 所花时间：res=[].insert(0, v) return res > res=[].append(v) return res[::-1] > res=[].append(v) res.reverse() return res
 
 ## 字典
 
