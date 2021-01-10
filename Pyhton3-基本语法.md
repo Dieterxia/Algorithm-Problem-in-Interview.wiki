@@ -5,6 +5,7 @@
 4. [列表](#列表)  
 5. [字典](#字典)  
 6. [位运算](#位运算)  
+7. [堆](#堆) 
 
 ## 输入输出
 * https://www.runoob.com/python3/python3-inputoutput.html
@@ -45,3 +46,13 @@
 * x & (x−1) 可以将x的二进制表示中的最低位的1置成0
 * bin(x - 1).count("1"), 如果x只有一个bit为1，则可以确定它的位置
 * 负数取反加1，python中int无限精度（和操作系统有关），相当于前面有无限个1需要进行操作n = n&0xffffffff
+
+## 堆
+* 数据结构堆（heap），是一种优先队列。优先队列让你能够以任意顺序添加对象，并随时（可能是在两次添加对象之间）找出（并删除）最小的元素
+* 模块heapq (heap + queue), from heapq import *
+  * heappush(heap, x) 将x压入堆中
+  * heappop(heap) 从堆中弹出最小的元素
+  * heapify(heap) 让列表具备堆特征, 根i比左节点2i和右节点2i+1小
+  * heapreplace(heap, x)  弹出最小的元素，并将x压入
+  * nlargest(n, iter) 返回iter中n个最大的元素
+  * nsmallest(n, iter) 返回iter中n个最小的元素
