@@ -37,6 +37,33 @@
 * 添加：list.append()还是原来的地址。[] + []新地址放这个新list, 不改变原list.
 * 赋值：a = b则指的是同一个地址。a = b.copy()或者b[:]则指向新地址。
 * 所花时间：res=[].insert(0, v) return res > res=[].append(v) return res[::-1] > res=[].append(v) res.reverse() return res
+* 排列：list.sort( key=None, reverse=False) 对列表进行排序升序。数字小或字母考前的在前。
+  * reverse: True时，大的在前，降序
+  * key为要比较的元素，(e.g. key=lambda x: x/(10**len(str(x))-1))。或者
+```python
+class cmp(str):
+    def __lt__(self, other):
+        return self+other < other+self
+        
+class Solution:
+    def minNumber(self, nums: [int]) -> str:
+        nums = sorted( [str(i) for i in nums] , key=cmp)
+        return "".join(nums)
+
+Or
+
+class Solution:
+    def minNumber(self, nums: List[int]) -> str:
+
+        from functools import cmp_to_key
+        
+        def compare(a,b) : 
+            return 1 if a+b > b+a else -1
+        
+        nums = sorted( [str(i) for i in nums] , key=cmp_to_key(compare)) 
+        return "".join(nums)
+```
+
 
 ## 字典
 
