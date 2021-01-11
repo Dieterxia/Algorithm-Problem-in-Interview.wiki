@@ -67,6 +67,7 @@ class Solution:
 
 ## 字典
 * dic.get(key, default=-1) 相比于dict[key]来说，不会报错
+* 从Python 3.6开始，字典变成有顺序的了。(https://www.cnblogs.com/xieqiankun/p/python_dict.html)
 
 ## 位运算
 * -x补码 即取反加1
