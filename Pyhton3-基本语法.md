@@ -66,6 +66,7 @@ class Solution:
 
 
 ## 字典
+* dic.get(key, default=-1) 相比于dict[key]来说，不会报错
 
 ## 位运算
 * -x补码 即取反加1
