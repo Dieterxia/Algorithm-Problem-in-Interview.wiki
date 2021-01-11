@@ -75,6 +75,13 @@ class Solution:
 * x & (x−1) 可以将x的二进制表示中的最低位的1置成0
 * bin(x - 1).count("1"), 如果x只有一个bit为1，则可以确定它的位置
 * 负数取反加1，python中int无限精度（和操作系统有关），相当于前面有无限个1需要进行操作n = n&0xffffffff
+* 异或: ^
+  * https://www.cnblogs.com/suoloveyou/archive/2012/04/25/2470292.html
+  * 交换律：a^b=b^a
+  * 结合律（即(a^b)^c == a^(b^c)）
+  * 对于任何数x，都有x^x=0，x^0=x
+  * 自反性 a xor b xor b = a xor 0 = a
+  * 两变量互换：a=a^b, b=a^b, a=b^a
 
 ## 堆
 * 数据结构堆（heap），是一种优先队列。优先队列让你能够以任意顺序添加对象，并随时（可能是在两次添加对象之间）找出（并删除）最小的元素
