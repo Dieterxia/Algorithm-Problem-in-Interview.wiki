@@ -97,7 +97,7 @@ class Solution:
 
 ## 容器数据类型
 * _collections_ 模块中的容器类型 https://docs.python.org/zh-cn/3/library/collections.html?highlight=deque#module-collections
-* _deque_(双向队列) 类似列表(list)的容器，实现了在两端快速添加(append)和弹出(pop)
+* _deque_(double-ended queue双向队列) 类似列表(list)的容器，实现了在两端快速添加(append)和弹出(pop)
 
 
 
