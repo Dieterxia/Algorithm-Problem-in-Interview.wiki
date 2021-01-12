@@ -6,6 +6,7 @@
 5. [字典](#字典)  
 6. [位运算](#位运算)  
 7. [堆](#堆) 
+8. [容器数据类型](#容器数据类型) 
 
 ## 输入输出
 * https://www.runoob.com/python3/python3-inputoutput.html
@@ -93,3 +94,13 @@ class Solution:
   * heappushpop(heap, x) 先压入x排序，之后弹出最小元素，效率比分开操作高
   * nlargest(n, iter) 返回iter中n个最大的元素
   * nsmallest(n, iter) 返回iter中n个最小的元素
+
+## 容器数据类型
+* collections模块中的容器类型 https://docs.python.org/zh-cn/3/library/collections.html?highlight=deque#module-collections
+* deque(双向队列) 类似列表(list)的容器，实现了在两端快速添加(append)和弹出(pop)
+
+
+
+
+
+
