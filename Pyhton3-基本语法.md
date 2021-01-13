@@ -75,7 +75,7 @@ class Solution:
 * x & (−x) 只有x的二进制表示中的最低位的1的位置位1
 * x & (x−1) 可以将x的二进制表示中的最低位的1置成0
 * bin(x - 1).count("1"), 如果x只有一个bit为1，则可以确定它的位置
-* 负数取反加1，python中int无限精度（和操作系统有关），相当于前面有无限个1需要进行操作n = n&0xffffffff
+* 负数取反加1，python中int无限精度（和操作系统有关），相当于前面有无限个1需要进行操作n = n&0xffffffff（将其变为32位）。如果n>0x7fffffff为负数时，要将其还原至Python的存储格式：n = ~(n^0xffffffff)即将32位以上值取反。
 * 异或: ^
   * https://www.cnblogs.com/suoloveyou/archive/2012/04/25/2470292.html
   * 交换律：a^b=b^a
