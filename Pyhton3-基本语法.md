@@ -31,7 +31,7 @@
 * https://www.runoob.com/python3/python3-basic-operators.html
 
 ## 字符串
-* 
+* _ord()_ 返回单个字符的ascii值（0-255）或者unicode数值. 相反 _chr()_ 输入一个整数[0，255]返回其对应的ascii符号
 
 ## 列表
 * 初始化创建：[0]*2可以，但[[0]*2]*2不行每行的数组所对应的地址相同，得用[[0]*2 for _ in range(2)]
