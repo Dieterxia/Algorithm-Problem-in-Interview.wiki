@@ -1,1 +1,1 @@
-[排序方法总结](https://github.com/Dieterxia/Interview-algorithm-questions/wiki/%E6%8E%92%E5%BA%8F%E6%96%B9%E6%B3%95%E6%80%BB%E7%BB%93) - [Pyhton3 基本语法](https://github.com/Dieterxia/Algorithm-Problem-in-Interview/wiki/Pyhton3-%E5%9F%BA%E6%9C%AC%E8%AF%AD%E6%B3%95#%E7%9B%AE%E5%BD%95)
+[[排序方法总结]] - [[Pyhton3 基本语法]]
