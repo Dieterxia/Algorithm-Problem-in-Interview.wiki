@@ -2,18 +2,18 @@
 ### Python
 * [[栈]]
 * [[堆]]
-* [[递归算法(recursion algorithm)]]
-* [[贪心法(greedy method)]]
-* [[分治法(divide and conquer method)]]
-* [[动态规划法(dynamic programing method)]]
-* [[回溯法(back track method)]]
-* [[分支限界法(branch and bound method)]]
+* [[递归算法(recursion-algorithm)]]
+* [[贪心法(greedy-method)]]
+* [[分支限界法(branch-and-bound-method)]]
+* [[动态规划法(dynamic-programing-method)]]
+* [[回溯法(back-track-method)]]
+* [[分支限界法(branch-and-bound-method)]]
 
 ### 数据结构
 * [[链表]]
 * [[二叉树]]
 
-### [[Pyhton3 基本语法]]
+### [[Pyhton3-基本语法]]
 
 ### [[排序方法总结]] 
 #### 1. 比较类排序
