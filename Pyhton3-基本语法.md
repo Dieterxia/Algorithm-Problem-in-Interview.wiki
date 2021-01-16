@@ -9,9 +9,9 @@
 8. [容器数据类型](#容器数据类型) 
 
 ## 输入输出
-* https://www.runoob.com/python3/python3-inputoutput.html
+* [https://www.runoob.com/python3/python3-inputoutput.html](https://www.runoob.com/python3/python3-inputoutput.html)
 * 输出: _print()_ 
-  * 格式化输出：https://www.runoob.com/w3cnote/python3-print-func-b.html
+  * [格式化输出](https://www.runoob.com/w3cnote/python3-print-func-b.html)
   * print(x) 自动换行，再加'\n'就是两行，不想换行则print(x, end='')
   * _str()_: 返回更适合人阅读的nice string。 _repr()_: 返回解释器易读的canonical strng, 同时会返回Python解析器能够识别的数据细节, 支持 
     eval(repr(object)) == object。
@@ -28,7 +28,7 @@
 
 
 ## 运算符
-* https://www.runoob.com/python3/python3-basic-operators.html
+* [https://www.runoob.com/python3/python3-basic-operators.html](https://www.runoob.com/python3/python3-basic-operators.html)
 
 ## 字符串
 * _ord()_ 返回单个字符的ascii值（0-255）或者unicode数值. 相反 _chr()_ 输入一个整数[0，255]返回其对应的ascii符号
@@ -68,7 +68,7 @@ class Solution:
 
 ## 字典
 * dic.get(key, default=-1) 相比于dict[key]来说，不会报错
-* 从Python 3.6开始，字典变成有顺序的了。(https://www.cnblogs.com/xieqiankun/p/python_dict.html)
+* 从Python 3.6开始，字典变成有顺序的了。([https://www.cnblogs.com/xieqiankun/p/python_dict.html](https://www.cnblogs.com/xieqiankun/p/python_dict.html))
 
 ## 位运算
 * -x补码 即取反加1
@@ -77,7 +77,7 @@ class Solution:
 * bin(x - 1).count("1"), 如果x只有一个bit为1，则可以确定它的位置
 * 负数取反加1，python中int无限精度（和操作系统有关），相当于前面有无限个1需要进行操作n = n&0xffffffff（将其变为32位）。如果n>0x7fffffff为负数时，要将其还原至Python的存储格式：n = ~(n^0xffffffff)即将32位以上值取反。
 * 异或: ^
-  * https://www.cnblogs.com/suoloveyou/archive/2012/04/25/2470292.html
+  * [https://www.cnblogs.com/suoloveyou/archive/2012/04/25/2470292.html](https://www.cnblogs.com/suoloveyou/archive/2012/04/25/2470292.html)
   * 交换律：a^b=b^a
   * 结合律（即(a^b)^c == a^(b^c)）
   * 对于任何数x，都有x^x=0，x^0=x
@@ -96,7 +96,7 @@ class Solution:
   * nsmallest(n, iter) 返回iter中n个最小的元素
 
 ## 容器数据类型
-* _collections_ 模块中的容器类型 https://docs.python.org/zh-cn/3/library/collections.html?highlight=deque#module-collections
+* _collections_ 模块中的[容器类型](https://docs.python.org/zh-cn/3/library/collections.html?highlight=deque#module-collections)
 * _deque_(double-ended queue双向队列) 类似列表(list)的容器，实现了在两端快速添加(append)和弹出(pop)
 
 
