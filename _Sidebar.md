@@ -4,7 +4,7 @@
 * [[堆]]
 * [[递归算法(recursion-algorithm)]]
 * [[贪心法(greedy-method)]]
-* [[分治法(divide-and-conquer-method)]]
+* [[分支限界法(branch-and-bound-method)]]
 * [[动态规划法(dynamic-programing-method)]]
 * [[回溯法(back-track-method)]]
 * [[分支限界法(branch-and-bound-method)]]
