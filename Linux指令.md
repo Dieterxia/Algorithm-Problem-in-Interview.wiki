@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 # 基本操作
 * 打开终端 Ctrl+Alt+T
 * [Ubuntu终端基础操作](https://blog.csdn.net/gaojinshan/article/details/9314435)
