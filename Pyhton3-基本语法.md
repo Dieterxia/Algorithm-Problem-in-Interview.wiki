@@ -7,6 +7,8 @@
 6. [位运算](#位运算)  
 7. [堆](#堆) 
 8. [容器数据类型](#容器数据类型) 
+9. [OpenCV](#OpenCV) 
+10. [os.path](#os.path) 
 
 ## 输入输出
 * [https://www.runoob.com/python3/python3-inputoutput.html](https://www.runoob.com/python3/python3-inputoutput.html)
@@ -99,6 +101,18 @@ class Solution:
 * _collections_ 模块中的[容器类型](https://docs.python.org/zh-cn/3/library/collections.html?highlight=deque#module-collections)
 * _deque_(double-ended queue双向队列) 类似列表(list)的容器，实现了在两端快速添加(append)和弹出(pop)
 
+## OpenCV
+* 在图片上叠加text
+  * import cv2，cv2.putText(image, text, org, font, fontScale, color[, thickness[, lineType[,bottomLeftOrigin]]])
+  * 也可以用PIL or Pillow，from PIL import ImageFont, ImageDraw, Image。和np.array之间转换。
+
+## os.path
+* os.path.dirname() 上一个包的路径
+* os.path.dirname() 路径中最后一个的名字
+* [遍历目录下所有文件](https://blog.csdn.net/lsq2902101015/article/details/51305825) os.walk()和os.listdir()
+* split(), os.path.split()和os.path.splitext()函数：https://blog.csdn.net/zzc15806/article/details/81352742
+* 文件是否存在：https://www.cnblogs.com/jhao/p/7243043.html 或者os.path.isdir(文件夹)
+* os.makedirs(dirs) 创建文件夹
 
 
 
