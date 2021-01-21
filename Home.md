@@ -8,7 +8,6 @@
 * [[回溯法(back-track-method)]]
 * [[分支限界法(branch-and-bound-method)]]
 
-
 ### 数据结构
 * [[栈]]
 * [[堆]]
