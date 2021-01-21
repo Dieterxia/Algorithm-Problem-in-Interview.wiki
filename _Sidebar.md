@@ -1,7 +1,5 @@
 ## [[笔试攻略|Home]]
-### Python
-* [[栈]]
-* [[堆]]
+### 算法
 * [[递归算法(recursion-algorithm)]]
 * [[贪心法(greedy-method)]]
 * [[分支限界法(branch-and-bound-method)]]
@@ -10,6 +8,8 @@
 * [[分支限界法(branch-and-bound-method)]]
 
 ### 数据结构
+* [[栈]]
+* [[堆]]
 * [[链表]]
 * [[二叉树]]
 

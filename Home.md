@@ -1,8 +1,6 @@
 # 笔试攻略
 
-## Python
-* [[栈]]
-* [[堆]]
+## 算法
 * [[递归算法(recursion-algorithm)]]
 * [[贪心法(greedy-method)]]
 * [[分治法(divide-and-conquer-method)]]
@@ -12,5 +10,7 @@
 
 
 ### 数据结构
+* [[栈]]
+* [[堆]]
 * [[链表]]
 * [[二叉树]]
