@@ -21,8 +21,8 @@
   * echo $PYTHONPATH 查看
   * export PYTHONPATH=/usr/local/bin:$PYTHONPATH 暂时修改
   * vim ~/.bashrc  export PATH=/usr/local/bin:$PATH 当前用户永久修改
-  * 添加https://blog.csdn.net/weixin_38870322/article/details/80169531，gedit ~/.bashrc export PYTHONPATH=/usr/local/bin:$PYTHONPATH source ~/.bashrc https://blog.csdn.net/c20081052/article/details/79715132
-  * 删除https://www.it-swarm.dev/zh/linux/%E4%BB%8E-path%E5%8F%98%E9%87%8F%E4%B8%AD%E5%88%A0%E9%99%A4%E5%86%97%E4%BD%99%E8%B7%AF%E5%BE%84/1068333844/
+  * [添加](https://blog.csdn.net/weixin_38870322/article/details/80169531)，和[gedit](https://blog.csdn.net/c20081052/article/details/79715132): gedit ~/.bashrc export PYTHONPATH=/usr/local/bin:$PYTHONPATH source ~/.bashrc
+  * [删除](https://www.it-swarm.dev/zh/linux/%E4%BB%8E-path%E5%8F%98%E9%87%8F%E4%B8%AD%E5%88%A0%E9%99%A4%E5%86%97%E4%BD%99%E8%B7%AF%E5%BE%84/1068333844/)
   * export PATH=路径1:路径2:路径4
 
 # screen
