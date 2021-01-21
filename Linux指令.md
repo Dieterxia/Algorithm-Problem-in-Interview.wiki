@@ -1,3 +1,28 @@
+# 基本操作
+* 打开终端 Ctrl+Alt+T
+* [Ubuntu终端基础操作](https://blog.csdn.net/gaojinshan/article/details/9314435)
+* 查看IP和MAC地址
+  * hostname -I -> tueimmk-argos 主机名
+  * ip addr show -> 129.187.227.229 IP地址
+  * ifconfig -a -> ether: 08:60:6e:86:4a:2f MAC地址
+* [复制转移删除文件](https://www.cnblogs.com/liaojie970/p/6746230.html)
+  * 复制：
+    * cp -r 原路径 目标路径 （复制目录下(-r)所有文件recursive）
+    * 多文件原路径为 /home/usr/dir/{file1,file2,file3,file4}
+  * 转移：mv -i 原路径 目标路径 （(-i)如有则询问是否覆盖）
+  * 删除：rm -ir 文件
+* [解压文件](https://www.cnblogs.com/cursorhu/p/5891699.html)：unzip filename.zip -d 目标文件夹
+* 查看文件信息磁盘占用
+  * [文件信息](https://blog.csdn.net/qq446282412/article/details/10414499)：du -h (-h是human-readable 以K，M，G为单位，提高信息的可读性)
+  * [磁盘占用](https://blog.csdn.net/achenyuan/article/details/78674102)：df -h
+* 添加删除PYTHONPATH环境变量
+  * echo $PYTHONPATH 查看
+  * export PYTHONPATH=/usr/local/bin:$PYTHONPATH 暂时修改
+  * vim ~/.bashrc  export PATH=/usr/local/bin:$PATH 当前用户永久修改
+  * 添加https://blog.csdn.net/weixin_38870322/article/details/80169531，gedit ~/.bashrc export PYTHONPATH=/usr/local/bin:$PYTHONPATH source ~/.bashrc https://blog.csdn.net/c20081052/article/details/79715132
+  * 删除https://www.it-swarm.dev/zh/linux/%E4%BB%8E-path%E5%8F%98%E9%87%8F%E4%B8%AD%E5%88%A0%E9%99%A4%E5%86%97%E4%BD%99%E8%B7%AF%E5%BE%84/1068333844/
+  * export PATH=路径1:路径2:路径4
+
 # screen
 * screen远程结果不会随ssh中断而中断
  1. 本地 Tools→Start SSH session 连接打开远程命令窗口
