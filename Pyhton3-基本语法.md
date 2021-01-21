@@ -8,7 +8,7 @@
 7. [堆](#堆) 
 8. [容器数据类型](#容器数据类型) 
 9. [OpenCV](#opencv) 
-10. [os.path](#os.path) 
+10. [os.path](#os-path) 
 
 ## 输入输出
 * [https://www.runoob.com/python3/python3-inputoutput.html](https://www.runoob.com/python3/python3-inputoutput.html)
@@ -107,13 +107,53 @@ class Solution:
   * 也可以用PIL or Pillow，from PIL import ImageFont, ImageDraw, Image。和np.array之间转换。
 
 ## os.path
-* os.path.dirname() 上一个包的路径
-* os.path.dirname() 路径中最后一个的名字
+* os.path.dirname() 上一个文件夹的路径，去掉文件名
 * [遍历目录下所有文件](https://blog.csdn.net/lsq2902101015/article/details/51305825) os.walk()和os.listdir()
-* split(), os.path.split()和os.path.splitext()函数：https://blog.csdn.net/zzc15806/article/details/81352742
-* 文件是否存在：https://www.cnblogs.com/jhao/p/7243043.html 或者os.path.isdir(文件夹)
+* [地址分割](https://blog.csdn.net/zzc15806/article/details/81352742) split(), os.path.split()和os.path.splitext()函数
+* [判断文件是否存在](https://www.cnblogs.com/jhao/p/7243043.html)或者os.path.isdir(文件夹)
 * os.makedirs(dirs) 创建文件夹
 
+## 数据存储和读取
+* [python字典快速保存于读取(.txt)](https://blog.csdn.net/u012155582/article/details/78077180)
+* numpy中的[savez()](https://blog.csdn.net/lilong117194/article/details/83589510)同时保存数组、字符串、字典数据
+* [python读取和存储dict()与.json格式文件](https://blog.csdn.net/qq_23926575/article/details/76566209)
+
+## 图形
+* [画3d曲线曲面图](https://blog.csdn.net/qq5q13638/article/details/78398997)
+* [读取,显示,保存图片](https://blog.csdn.net/u010472607/article/details/78855816)
+
+## 函数
+* [类中的@staticmethod@classmethod方法](https://zhuanlan.zhihu.com/p/28010894)
+    * 不带装饰器的实例方法绑定实例对象
+    * @classmethod 装饰的类方法 绑定类对象 不需创造实例
+    * @staticmethod 装饰的静态方法 无绑定 和类外方法一样
+
+## 正态分布
+* 3个sigma标准差之外的概率小于0.1
+* numpy.random.normal(loc=平均值, scale=标准差)
+* 截断分布 from scipy.stats import truncnorm
+  * sample = truncnorm.rvs(min, max, loc=, scale=, size=)
+  * min和max是（上下限- mu) / sigma计算得来的
+  * http://sofasofa.io/forum_main_post.php?postid=1004424
+  * https://blog.csdn.net/CSDNBigBoy/article/details/97034126
+  
+## builtins内置函数eval()和exec()
+* eval()计算数学表达式
+* exec()能够动态地执行复杂的Python代码
+  * https://segmentfault.com/a/1190000014581721
+  
+## argparse命令行选项、参数和子命令解析器
+* 模块可以让人轻松编写用户友好的命令行接口。程序定义它需要的参数，然后 argparse 将弄清如何从 sys.argv 解析出那些参数。 argparse 模块还会自动生成帮助和使用手册，并在用户给程序传入无效参数时报出错误信息。
+* 创建 ArgumentParser() 对象
+* 调用 add_argument() 方法添加参数
+* 使用 parse_args() 解析添加的参数
+* sys.argv[0]来确定如何在帮助消息中显示程序名称. sys.argv[1:]是命令行输入的参数
+* https://docs.python.org/zh-cn/3/library/argparse.html
+* https://docs.python.org/zh-cn/3/howto/argparse.html
+
+## tuple前加*
+* unpack 输出里面的元素 
+* a = (1, 2) b = [1, *a, 1] = [1, 1, 2, 1]
 
 
 
