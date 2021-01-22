@@ -3,6 +3,7 @@
 # 基本操作
 * 打开终端 Ctrl+Alt+T
 * [Ubuntu终端基础操作](https://blog.csdn.net/gaojinshan/article/details/9314435)
+* sudo 管理者权限
 * 查看IP和MAC地址
   * hostname -I -> tueimmk-argos 主机名
   * ip addr show -> 129.187.227.229 IP地址
@@ -13,12 +14,14 @@
     * 多文件原路径为 /home/usr/dir/{file1,file2,file3,file4}
   * 转移：mv -i 原路径 目标路径 （(-i)如有则询问是否覆盖）
   * 删除：rm -ir 文件
+  * 创造：mkdir 文件夹路径
+  * ls -l 文件夹 查看文件夹和文件的读写权限
 * [解压文件](https://www.cnblogs.com/cursorhu/p/5891699.html)：unzip filename.zip -d 目标文件夹
 * 查看文件信息磁盘占用
   * [文件信息](https://blog.csdn.net/qq446282412/article/details/10414499)：du -h (-h是human-readable 以K，M，G为单位，提高信息的可读性)
   * [磁盘占用](https://blog.csdn.net/achenyuan/article/details/78674102)：df -h
 * 添加删除PYTHONPATH环境变量
-  * echo $PYTHONPATH 查看
+  * echo $PYTHONPATH 查看 （echo命令用于在shell中打印shell变量的值，或者直接输出指定的字符串。）
   * export PYTHONPATH=/usr/local/bin:$PYTHONPATH 暂时修改
   * vim ~/.bashrc  export PATH=/usr/local/bin:$PATH 当前用户永久修改
   * [添加](https://blog.csdn.net/weixin_38870322/article/details/80169531)，和[gedit](https://blog.csdn.net/c20081052/article/details/79715132): gedit ~/.bashrc export PYTHONPATH=/usr/local/bin:$PYTHONPATH source ~/.bashrc
