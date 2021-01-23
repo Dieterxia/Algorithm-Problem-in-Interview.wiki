@@ -145,7 +145,8 @@ class Solution:
 * a = (1, 2) b = [1, *a, 1] = [1, 1, 2, 1]
 
 ## 文献引用
-<div id="refer-anchor-1"></div>
+<a id="ref-1"/>
+
 - [1] [Pyhton3菜鸟教程](https://www.runoob.com/python3/python3-tutorial.html)
 
 
