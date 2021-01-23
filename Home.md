@@ -8,8 +8,12 @@
 * [[回溯法(back-track-method)]]
 * [[分支限界法(branch-and-bound-method)]]
 
-### 数据结构
+## 数据结构
 * [[栈]]
 * [[堆]]
 * [[链表]]
 * [[二叉树]]
+
+## [机器学习](https://github.com/Dieterxia/Concepts-Machine-Learning)
+
+## [深度学习](https://github.com/Dieterxia/Deep-Learning)
