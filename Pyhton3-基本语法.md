@@ -1,14 +1,4 @@
-##### [目录](#目录)  
-1. [输入输出](#输入输出)  
-2. [运算符](#运算符)  
-3. [字符串](#字符串)  
-4. [列表](#列表)  
-5. [字典](#字典)  
-6. [位运算](#位运算)  
-7. [堆](#堆) 
-8. [容器数据类型](#容器数据类型) 
-9. [OpenCV](#opencv) 
-10. [os.path](#os-path) 
+[[_TOC_]]
 
 ## 输入输出
 * [https://www.runoob.com/python3/python3-inputoutput.html](https://www.runoob.com/python3/python3-inputoutput.html)
@@ -27,7 +17,6 @@
        * d = {'g': 1, 'r': 2, 't': 3}: 'r: {0[r]:d}; g: {0[g]:d}; t: {0[t]:d}'.format(d) = 'r: {r}; g: {g:d}; t: {t:d}'.format(**d) -> 'r: 2; g: 1; t: 3'
 
 * 输入: _input()_
-
 
 ## 运算符
 * [https://www.runoob.com/python3/python3-basic-operators.html](https://www.runoob.com/python3/python3-basic-operators.html)
@@ -155,6 +144,8 @@ class Solution:
 * unpack 输出里面的元素 
 * a = (1, 2) b = [1, *a, 1] = [1, 1, 2, 1]
 
-
+## 文献引用
+<div id="refer-anchor-1"></div>
+- [1] [Pyhton3菜鸟教程](https://www.runoob.com/python3/python3-tutorial.html)
 
 
