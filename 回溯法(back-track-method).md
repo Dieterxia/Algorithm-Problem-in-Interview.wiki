@@ -12,4 +12,4 @@
   * 怎么返回上一状态。（栈）
   * 最终目标是什么，怎么使用剪纸去掉不需要深入的分支。
  
-* [LeetCOde 46. 全排列 详解](https://leetcode-cn.com/problems/permutations/solution/hui-su-suan-fa-python-dai-ma-java-dai-ma-by-liweiw/)
+* [LeetCode 46. 全排列 详解](https://leetcode-cn.com/problems/permutations/solution/hui-su-suan-fa-python-dai-ma-java-dai-ma-by-liweiw/)
