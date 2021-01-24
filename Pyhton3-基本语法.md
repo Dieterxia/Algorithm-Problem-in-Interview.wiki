@@ -18,6 +18,9 @@
 
 * 输入: _input()_
 
+## 基本数据类型
+* float('inf')可以表示无穷大
+
 ## 运算符
 * [https://www.runoob.com/python3/python3-basic-operators.html](https://www.runoob.com/python3/python3-basic-operators.html)
 
