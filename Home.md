@@ -7,6 +7,8 @@
 * [[动态规划法(dynamic-programing-method)]]
 * [[回溯法(back-track-method)]]
 * [[分支限界法(branch-and-bound-method)]]
+* 二分查找
+* 滑动窗口
 
 ## 数据结构
 * [[栈]]
