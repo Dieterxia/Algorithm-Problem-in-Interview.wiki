@@ -16,7 +16,11 @@
        * '{0:10} ==> {1:5d}'.format('name', 12) -> 第一个0：'name'靠左至少占10格，第二个1：12靠右至少占5格. {:2.3f} -> 保留三位小数，至少占两格
        * d = {'g': 1, 'r': 2, 't': 3}: 'r: {0[r]:d}; g: {0[g]:d}; t: {0[t]:d}'.format(d) = 'r: {r}; g: {g:d}; t: {t:d}'.format(**d) -> 'r: 2; g: 1; t: 3'
 
-* 输入: _input()_
+* 输入: 
+  * _input()_
+  * import sys, sys.stdin.readline()
+  * 如果有多行，则使用strip()取出输入收尾的多余的空格、回车、缩进等等字符
+  * list(map(int,input().split()))将输入字符串转为int的数组
 
 ## 基本数据类型
 * float('inf')可以表示无穷大
