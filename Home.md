@@ -8,6 +8,7 @@
 * [[回溯法(back-track-method)]]
 * [[分支限界法(branch-and-bound-method)]]
 * [[排序方法总结]]
+* [[是否包含问题]]
 * 二分查找
 * 滑动窗口
 * 双指针
