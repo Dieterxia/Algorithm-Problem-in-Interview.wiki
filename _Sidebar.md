@@ -15,10 +15,6 @@
 * [[链表]]
 * [[二叉树]]
 
-### [[Pyhton3-基本语法]]
-
-### [[Linux指令]]
-
 ### Java
 * 数据结构
   * [链表](https://github.com/Dieterxia/Algorithm-Problem-in-Interview/wiki/j%E9%93%BE%E8%A1%A8)
