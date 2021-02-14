@@ -113,6 +113,8 @@ class Solution:
 * [python字典快速保存于读取(.txt)](https://blog.csdn.net/u012155582/article/details/78077180)
 * numpy中的[savez()](https://blog.csdn.net/lilong117194/article/details/83589510)同时保存数组、字符串、字典数据
 * [python读取和存储dict()与.json格式文件](https://blog.csdn.net/qq_23926575/article/details/76566209)
+* pandas
+    * [read_csv()方法](https://www.cnblogs.com/traditional/p/12514914.html)
 
 ## 图形
 * [画3d曲线曲面图](https://blog.csdn.net/qq5q13638/article/details/78398997)
