@@ -22,12 +22,13 @@
     ```python
     # 多行输入，可以用空换行结束或control+D结束(EOF)
     while True:
-        line = sys.stdin.readline().strip() # 或者 line = input()可以有空换行结束（control+D报错）
+        line = sys.stdin.readline().strip() # strip()去掉换行符，不然空换行没用
+        # 或者 line = input()可以用空换行结束（但control+D报错）
         if not line:
             break
-    # try catch用control+D结束
+    # input()可以用try catch用control+D结束
     while True:
-        try
+        try:
             line = input()
         except:
             break
