@@ -33,6 +33,11 @@
             line = input()
         except:
             break
+            
+    # python3 不需要额外操作，可以做到control+D结束(EOF)
+    for line in sys.stdin:
+        a = line.split()
+        print(int(a[0]) + int(a[1]))        
     ```
   * sys.stdin.readlines(): 多行读取，包括换行'\n'，保存为数组以换行符为界限，最后一行control+D结束不读取。
   * sys.stdin.read()：也是多行读取，输出为str，不读换行符，换行符直接起作用，control+D结束。
