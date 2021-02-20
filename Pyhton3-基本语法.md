@@ -20,10 +20,16 @@
   * input(): 读取单行输入，回车结束，不会读取最后的换行'\n'
   * import sys, sys.stdin.readline(): 读取单行输入，回车结束，会读取最后的换行'\n'，可以用strip()去掉末尾的换行符。
     ```python
-    # 多行输入，可以用空换行结束或control+D结束
+    # 多行输入，可以用空换行结束或control+D结束(EOF)
     while True:
-        line = sys.stdin.readline().strip() # 或者 line = input()
+        line = sys.stdin.readline().strip() # 或者 line = input()可以有空换行结束（control+D报错）
         if not line:
+            break
+    # try catch用control+D结束
+    while True:
+        try
+            line = input()
+        except:
             break
     ```
   * sys.stdin.readlines(): 多行读取，包括换行'\n'，保存为数组以换行符为界限，最后一行control+D结束不读取。
