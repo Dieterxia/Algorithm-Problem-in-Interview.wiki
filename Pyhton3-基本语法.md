@@ -26,7 +26,7 @@
         if not line:
             break
     ```
-  * sys.stdin.readlines(): 读取所有输入包括换行'\n'，保存为数组以换行符为界限，control+D结束
+  * sys.stdin.readlines(): 多行读取，包括换行'\n'，保存为数组以换行符为界限，最后一行control+D结束不读取。
   * sys.stdin.read()：也是多行读取，输出为str，不读换行符，换行符直接起作用，control+D结束。
   * list(map(int,input().split()))将输入字符串转为int的数组
 
