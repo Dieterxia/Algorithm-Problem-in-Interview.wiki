@@ -26,6 +26,7 @@
         # 或者 line = input()可以用空换行结束（但control+D报错）
         if not line:
             break
+            
     # input()可以用try catch用control+D结束
     while True:
         try:
