@@ -17,9 +17,17 @@
        * d = {'g': 1, 'r': 2, 't': 3}: 'r: {0[r]:d}; g: {0[g]:d}; t: {0[t]:d}'.format(d) = 'r: {r}; g: {g:d}; t: {t:d}'.format(**d) -> 'r: 2; g: 1; t: 3'
 
 * 输入: 
-  * _input()_
-  * import sys, sys.stdin.readline()
-  * 如果有多行，则使用strip()取出输入收尾的多余的空格、回车、缩进等等字符
+  * input(): 读取单行输入，回车结束，不会读取最后的换行'\n'
+  * import sys, sys.stdin.readline(): 读取单行输入，回车结束，会读取最后的换行'\n'，可以用strip()去掉末尾的换行符。
+    ```python
+    # 多行输入，可以用空换行结束或control+D结束
+    while True:
+        line = sys.stdin.readline().strip()
+        if not line:
+            break
+    ```
+  * sys.stdin.readlines(): 读取所有输入包括换行'\n'，control+D结束
+  * sys.stdin.read()：也是多行读取，输出为str，不读换行符，换行符直接起作用，control+D结束。
   * list(map(int,input().split()))将输入字符串转为int的数组
 
 ## 基本数据类型
