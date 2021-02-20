@@ -22,7 +22,7 @@
     ```python
     # 多行输入，可以用空换行结束或control+D结束
     while True:
-        line = sys.stdin.readline().strip()
+        line = sys.stdin.readline().strip() # 或者 line = input() 
         if not line:
             break
     ```
