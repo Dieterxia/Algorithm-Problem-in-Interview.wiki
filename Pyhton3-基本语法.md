@@ -89,6 +89,7 @@ class Solution:
 * dic.get(key, default=-1) 相比于dict[key]来说，不会报错
 * 从Python 3.6开始，字典变成有顺序的了。([https://www.cnblogs.com/xieqiankun/p/python_dict.html](https://www.cnblogs.com/xieqiankun/p/python_dict.html))
 * for key in dic和for key in dic.keys()是一样的。想要排序keys可以：for key in sorted(dic, reverse=False):升序。当然也可以for key, val in dic.items():
+* 遍历多个迭代器也可以for k, v in zip(keys, vals):
 
 ## 位运算
 * -x补码 即取反加1
