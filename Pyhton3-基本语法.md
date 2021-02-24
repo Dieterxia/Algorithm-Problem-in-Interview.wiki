@@ -91,6 +91,11 @@ class Solution:
 * for key in dic和for key in dic.keys()是一样的。想要排序keys可以：for key in sorted(dic, reverse=False):升序。当然也可以for key, val in dic.items():
 * 遍历多个迭代器也可以for k, v in zip(keys, vals):
 
+## 集合
+* 集合（set）是一个无序的不重复元素序列。
+* 可以用{x}或者set(iter)创建集合
+* add(x)添加元素，remove(x)删除元素	
+
 ## 位运算
 * -x补码 即取反加1
 * x & (−x) 只有x的二进制表示中的最低位的1的位置位1
