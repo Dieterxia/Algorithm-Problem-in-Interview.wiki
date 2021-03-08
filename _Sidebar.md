@@ -6,6 +6,7 @@
 * [[动态规划法(dynamic-programing-method)]]
 * [[回溯法(back-track-method)]]
 * [[分支限界法(branch-and-bound-method)]]
+* [[并查集]]
 * [[排序方法总结]]
 * [[搜索问题]]
 * [[二分查找]]
