@@ -57,6 +57,12 @@
 * 添加：list.append()还是原来的地址。[] + []新地址放这个新list, 不改变原list.
 * 赋值：a = b则指的是同一个地址。a = b.copy()或者b[:]则指向新地址。
 * 所花时间：res=[].insert(0, v) return res > res=[].append(v) return res[::-1] > res=[].append(v) res.reverse() return res
+  reverse改变原数组不返回，[::-1]不改变原数组，返回倒序
+# 打乱排序:
+```python
+import random
+random.shuffle(list)
+```
 * 排列：list.sort( key=None, reverse=False) 对列表进行排序升序。数字小或字母考前的在前。
   * reverse: True时，大的在前，降序
   * key为要比较的元素，(e.g. key=lambda x: x/(10**len(str(x))-1))。或者
