@@ -58,7 +58,7 @@
 * 赋值：a = b则指的是同一个地址。a = b.copy()或者b[:]则指向新地址。
 * 所花时间：res=[].insert(0, v) return res > res=[].append(v) return res[::-1] > res=[].append(v) res.reverse() return res
   reverse改变原数组不返回，[::-1]不改变原数组，返回倒序
-# 打乱排序:
+* 打乱排序:
 ```python
 import random
 random.shuffle(list)
