@@ -20,6 +20,7 @@
 * [[堆]]
 * [[链表]]
 * [[二叉树]]
+* Trie（前缀树）
 
 ## [机器学习](https://github.com/Dieterxia/Concepts-Machine-Learning)
 
