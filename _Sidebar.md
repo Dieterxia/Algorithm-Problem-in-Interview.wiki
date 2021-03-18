@@ -18,9 +18,3 @@
 * [[哈希表]]
 * [[链表]]
 * [[二叉树]]
-
-### Java
-* 数据结构
-  * [链表](https://github.com/Dieterxia/Algorithm-Problem-in-Interview/wiki/j%E9%93%BE%E8%A1%A8)
-  * [哈希](https://github.com/Dieterxia/Algorithm-Problem-in-Interview/wiki/Hash)
-* 算法
